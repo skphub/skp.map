@@ -1,0 +1,6 @@
+{
+  "name": "SKP 3D Digital Twin Map — GISTDA Sriracha",
+  "description": "Interactive 3D Digital Twin map of Space Krenovation Park (SKP), GISTDA Sriracha, Chonburi with 11 detailed buildings, road routing, zones, and day/night lighting.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
